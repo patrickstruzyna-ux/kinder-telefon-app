@@ -1,0 +1,19 @@
+Produktanforderungen für Kinder-Telefon-App
+
+Ziel: Eine interaktive und benutzerfreundliche App für Kinder, um spielerisch das Telefonieren zu erlernen.
+
+Funktionen:
+- Einfache Anrufoberfläche mit großen Buttons
+- Integration von Spielcharakteren
+- Sicherheitsfunktionen für kindgerechte Nutzung
+- Tutorial für erste Schritte
+
+Technische Anforderungen:
+- React-basierte Frontend-Implementierung
+- Mobile-first Design
+- Unterstützung für gängige Bildschirmgrößen
+
+Zeitplan:
+- Phase 1: UI-Design (2 Wochen)
+- Phase 2: Kernfunktionen (4 Wochen)
+- Phase 3: Testing (2 Wochen)
